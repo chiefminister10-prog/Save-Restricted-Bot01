@@ -1,0 +1,9 @@
+# KMJ TIPS - Save Restricted Content Bot
+# Telegram : @kmjtrick | Owner : @ZB_EXPLOIT | Made By Kmj Tips
+
+__pycache__/
+*.py[cod]
+*.session
+*.session-journal
+.env
+*.log
