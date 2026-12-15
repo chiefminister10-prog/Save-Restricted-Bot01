@@ -1,8 +1,8 @@
 # ─────────────────────────────────────────────
-#   KMJ TIPS - Save Restricted Content Bot
-#   Telegram  : @kmjtrick
-#   Owner     : @ZB_EXPLOIT
-#   Made By Kmj Tips
+#   DESHRAJ - Save Restricted Content Bot
+#   Telegram  : @Deshraj_0fficial
+#   Owner     : @Deshraj_0fficial
+#   Made By D E S H R A J
 # ─────────────────────────────────────────────
 
 from pyrogram import Client
@@ -13,33 +13,33 @@ from config import API_ID, API_HASH, BOT_TOKEN, STRING_SESSION, LOGIN_SYSTEM
 # start() plugin loading ke waqt running loop ke andar kabhi await nahi
 # hota tha, jisse session mode me downloads fail hote the.
 if STRING_SESSION is not None and LOGIN_SYSTEM == False:
-    KMJUser = Client("KMJTips", api_id=API_ID, api_hash=API_HASH, session_string=STRING_SESSION)
+    DESHRAJUser = Client("DESHRAJ", api_id=API_ID, api_hash=API_HASH, session_string=STRING_SESSION)
 else:
-    KMJUser = None
+    DESHRAJUser = None
 
 class Bot(Client):
 
     def __init__(self):
         super().__init__(
-            "kmjtips bot",
+            "Deshraj bot",
             api_id=API_ID,
             api_hash=API_HASH,
             bot_token=BOT_TOKEN,
-            plugins=dict(root="KMJTips"),
-            workers=150,
-            sleep_threshold=5
+            plugins=dict(root="DESHRAJ"),
+            workers=20,
+            sleep_threshold=120
         )
 
     async def start(self):
         await super().start()
-        print('⚡ KMJ Tips Bot Started - Powered By @kmjtrick')
+        print('⚡ Deshraj Your Bot Started - Powered By @Deshraj_0fficial')
 
     async def stop(self, *args):
         await super().stop()
-        print('KMJ Tips Bot Stopped')
+        print('Deshraj Your Bot Stopped')
 
 if __name__ == "__main__":
     bot = Bot()
     bot.run()
 
-# KMJ TIPS | @kmjtrick | Owner @ZB_EXPLOIT | Made By Kmj Tips
+# DESHRAJ | @Deshraj_0fficial | Owner @Deshraj_0fficial | Made By Deshraj
